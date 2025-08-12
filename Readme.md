@@ -1,14 +1,14 @@
 
 
 <h1 align="center">🌌 Dreeam00</h1>
-<p align="center" class="lang-jp">パソコンが好きな開発者</p>
+<p align="center" class="lang-jp">個人開発</p>
 
 ---
 
 ## 🧭 Status / ステータス
 
 - 🎯 <span class="lang-jp">現在の関心：Windows向けのブラウザとCLIツールの開発</span>
-- 🧪 <span class="lang-jp">学習中：.NET 9, WebView2, シェルスクリプト, UI/UXデザイン</span>
+- 🧪 <span class="lang-jp">学習中：.NET 9, WebView2, フロントエンド, UI/UXデザイン</span>
 - 🛠️ <span class="lang-jp">スタイル：ミニマル・機能重視・ちょっと反骨</span>
 
 ---
